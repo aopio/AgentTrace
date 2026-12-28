@@ -1,4 +1,4 @@
-# Agent Trace Validation Plan
+# AgentTrace Validation Plan
 
 Canonical checklist for contributors and maintainers. CI automates the daily
 gates; release workflow automates pre-publish artifact validation.

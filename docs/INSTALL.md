@@ -1,6 +1,6 @@
-# Installing Agent Trace
+# Installing AgentTrace
 
-Agent Trace supports three install paths: Cargo (crates.io), prebuilt GitHub
+AgentTrace supports three install paths: Cargo (crates.io), prebuilt GitHub
 Release archives, and building from source.
 
 > **Pre-release:** Until v0.1.0 is published, build from source is the supported
@@ -40,8 +40,8 @@ Release archives include `INSTALL.md` at the archive root with these instruction
 ```bash
 version={version}
 target=x86_64-unknown-linux-gnu
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
 sha256sum -c "agent-trace-v${version}-${target}.tar.gz.sha256"
 tar xzf "agent-trace-v${version}-${target}.tar.gz"
 sudo mv agent-trace /usr/local/bin/
@@ -62,8 +62,8 @@ Same archive shape with an Apple target triple:
 version={version}
 target=aarch64-apple-darwin   # Apple Silicon
 # or: target=x86_64-apple-darwin   # Intel Mac
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
 shasum -a 256 -c "agent-trace-v${version}-${target}.tar.gz.sha256"
 tar xzf "agent-trace-v${version}-${target}.tar.gz"
 sudo mv agent-trace /usr/local/bin/
@@ -97,7 +97,7 @@ developing locally:
 
 ```bash
 rustup toolchain install 1.88.0
-git clone https://github.com/XxAndrewOxX/AgentTrace.git
+git clone https://github.com/aopio/AgentTrace.git
 cd AgentTrace
 cargo build --locked --release
 ./target/release/agent-trace --version

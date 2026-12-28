@@ -1,9 +1,9 @@
 {
   "schemaVersion": "0.1",
   "name": "agent-trace",
-  "displayName": "Agent Trace",
+  "displayName": "AgentTrace",
   "description": "Git-backed document memory, trace continuity, and permissioned writes for agent workflows.",
-  "homepage": "https://github.com/XxAndrewOxX/AgentTrace",
+  "homepage": "https://github.com/aopio/AgentTrace",
   "runtime": {
     "type": "mcp",
     "command": "agent-trace",
@@ -17,7 +17,7 @@
       "command": "cargo install agent-trace"
     },
     "githubRelease": {
-      "repository": "XxAndrewOxX/AgentTrace",
+      "repository": "aopio/AgentTrace",
       "artifactPattern": "agent-trace-v{version}-{target}.{archiveExt}",
       "checksumPattern": "agent-trace-v{version}-{target}.{archiveExt}.sha256"
     }

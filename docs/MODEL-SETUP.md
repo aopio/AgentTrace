@@ -1,6 +1,6 @@
 # Model Setup — Synthesis Provider Guide
 
-Agent Trace integrates with Ollama (local) or remote AI providers for trace
+AgentTrace integrates with Ollama (local) or remote AI providers for trace
 synthesis. Use `model ensure` to automatically start the Ollama daemon and pull
 the configured model.
 

@@ -1,8 +1,8 @@
-# agent-trace — Agent Document Manager
+# AgentTrace — Agent Document Manager
 
 ## Project Overview
 
-Agent Trace is a git-backed document store for agent workflows. See
+AgentTrace is a git-backed document store for agent workflows. See
 [`docs/VALIDATION-PLAN.md`](docs/VALIDATION-PLAN.md) for E2E and release
 validation. See [`docs/ADVERSARIAL-VALIDATION.md`](docs/ADVERSARIAL-VALIDATION.md)
 for adversarial case specs.
@@ -26,7 +26,7 @@ for adversarial case specs.
 - `src/runtime/` — poll loop, change processor, session management
 - `src/adapters/` — MCP server and TUI
 - `src/commands/` — CLI command implementations
-- `src/trace/` — context synthesis, logs, agent trace markdown, resume briefings
+- `src/trace/` — context synthesis, logs, `AGENT-TRACE.md`, resume briefings
 - `src/llm/` — synthesis backend facade (`Llm`), HTTP/Ollama providers, prompts
 
 ## Build Order

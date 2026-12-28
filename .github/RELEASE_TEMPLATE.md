@@ -1,4 +1,4 @@
-# Agent Trace release checklist
+# AgentTrace release checklist
 
 Use this template with automated release notes from `CHANGELOG.md`. See
 [`docs/VALIDATION-PLAN.md`](../docs/VALIDATION-PLAN.md) for the full validation
@@ -27,7 +27,7 @@ and place `agent-trace` on `PATH`. See `INSTALL.md` in the release archive.
 
 ## Agent integration
 
-Agent Trace exposes an MCP server through the released CLI:
+AgentTrace exposes an MCP server through the released CLI:
 
 ```bash
 agent-trace mcp --path . --actor <agent-name>

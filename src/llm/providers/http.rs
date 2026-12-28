@@ -129,8 +129,8 @@ impl HttpBackend {
                 .header("anthropic-version", "2023-06-01"),
             SynthesisProvider::Openrouter => req
                 .header("Authorization", format!("Bearer {key}"))
-                .header("HTTP-Referer", "https://github.com/XxAndrewOxX/AgentTrace")
-                .header("X-Title", "agent-trace"),
+                .header("HTTP-Referer", "https://github.com/aopio/AgentTrace")
+                .header("X-Title", "AgentTrace"),
             _ => req.header("Authorization", format!("Bearer {key}")),
         }
     }

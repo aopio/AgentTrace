@@ -158,7 +158,7 @@ fn cmd_status(store_root: Option<&std::path::Path>, output: &dyn CliOutput) -> R
 }
 
 fn cmd_setup(store_root: Option<&std::path::Path>, output: &dyn CliOutput) -> Result<()> {
-    output.line("Agent Trace — synthesis setup")?;
+    output.line("AgentTrace — synthesis setup")?;
     output.line("Providers: openai, anthropic, openrouter, ollama, custom")?;
     output.line("Enter provider [ollama]: ")?;
     let mut line = String::new();
