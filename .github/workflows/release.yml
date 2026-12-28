@@ -273,6 +273,6 @@ jobs:
             gh release create "${TAG}" release-artifacts/* \
               --draft \
               --verify-tag \
-              --title "Agent Trace ${TAG}" \
+              --title "AgentTrace ${TAG}" \
               --notes-file release-notes.md
           fi

@@ -1,6 +1,6 @@
-# agent-trace
+# AgentTrace
 
-`agent-trace` is a git-backed document store for agent workflows with two core guarantees:
+AgentTrace is a git-backed document store for agent workflows with two core guarantees:
 
 1. **Persistent observability across sessions** (cross-session trace continuity)
 2. **Reliable recovery and easy resume** after dropped processes or IDE sessions
@@ -25,14 +25,14 @@ Install from crates.io (available after v0.1.0 is published):
 cargo install agent-trace
 ```
 
-Or download a prebuilt binary from [GitHub Releases](https://github.com/XxAndrewOxX/AgentTrace/releases) once v0.1.0 is published.
+Or download a prebuilt binary from [GitHub Releases](https://github.com/aopio/AgentTrace/releases) once v0.1.0 is published.
 Substitute `{version}` with the release version (for example `0.1.0`):
 
 ```bash
 version={version}
 target=x86_64-unknown-linux-gnu
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
-curl -LO "https://github.com/XxAndrewOxX/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz"
+curl -LO "https://github.com/aopio/AgentTrace/releases/download/v${version}/agent-trace-v${version}-${target}.tar.gz.sha256"
 sha256sum -c "agent-trace-v${version}-${target}.tar.gz.sha256"
 tar xzf "agent-trace-v${version}-${target}.tar.gz"
 sudo mv agent-trace /usr/local/bin/

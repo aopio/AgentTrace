@@ -1,6 +1,6 @@
 # Agent plugin distribution plan
 
-Agent Trace should integrate with agents as a thin MCP plugin around the same
+AgentTrace should integrate with agents as a thin MCP plugin around the same
 released `agent-trace` CLI binary. The plugin layer should not reimplement
 document storage, permissions, or git history.
 
@@ -13,7 +13,7 @@ claude install agent-trace
 codex install agent-trace
 ```
 
-If a specific agent does not support an install registry yet, Agent Trace should
+If a specific agent does not support an install registry yet, AgentTrace should
 offer the closest supported path after the first release and setup command are
 implemented:
 

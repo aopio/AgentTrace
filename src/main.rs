@@ -17,7 +17,7 @@ use std::path::PathBuf;
 #[command(
     name = "agent-trace",
     version,
-    about = "Agent Document Manager — git-backed document store with AI integration",
+    about = "AgentTrace — git-backed document memory, trace continuity, and permissioned writes for agent workflows",
     arg_required_else_help = true
 )]
 pub struct Cli {

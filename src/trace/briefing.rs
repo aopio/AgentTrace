@@ -418,7 +418,7 @@ pub fn assemble_resume_briefing(
     let manifest = Manifest::load(store_root)?;
     let plan_content = read_plan_content(store_root, &manifest);
 
-    let mut out = String::from("=== Agent Trace Resume Briefing ===\n\n");
+    let mut out = String::from("=== AgentTrace Resume Briefing ===\n\n");
 
     out.push_str("## 1. Overall Objective\n");
     out.push_str(&extract_objective(&plan_content));
